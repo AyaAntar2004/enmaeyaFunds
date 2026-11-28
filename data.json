@@ -3,7 +3,7 @@
     "title": "enmaeya Funding & Opportunities Dashboard",
     "subtitle": "Lebanon development projects, funding relationships, and where they lead",
     "reportingPeriod": "1 January to 7 November 2026",
-    "lastRecord": "25 November 2026",
+    "lastRecord": "27 November 2026",
     "footnote": "Illustrative prototype only. Funding amounts and relationships require final cleaning and validation."
   },
   "hero": {
@@ -20678,6 +20678,36 @@
       "origin": "Daily run",
       "sourceChecked": "Re-checked at source",
       "livePageEvidence": "\"لقد أطلقنا اليوم مبادرتين: المبادرة الأولى: تدريب مليون لبناني على استخدام الذكاء الاصطناعي التوليدي.\"",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Telecommunications",
+      "ministryCode": "MoTel",
+      "sector": "development",
+      "project": "ITU–Lebanon Country Programme",
+      "status": "Announced",
+      "funders": [],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "International Telecommunication Union"
+      ],
+      "region": "National",
+      "date": "2026-11-27",
+      "confidence": "Medium",
+      "sourceFeed": "Ministry of Telecommunications TRA",
+      "description": "The ITU–Lebanon Country Programme aims to support the recovery and modernization of Lebanon's telecommunications sector, focusing on network recovery, security, resilience, and digital skills, with international assistance mobilized for the period 2027-2030.",
+      "sourceLink": "https://www.tra.gov.lb/NewsDetails.aspx?pageid=3936",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "2027-01 -> 2030-12",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "",
       "fundingType": "External donor"
     }
   ]
