@@ -3,7 +3,7 @@
     "title": "enmaeya Funding & Opportunities Dashboard",
     "subtitle": "Lebanon development projects, funding relationships, and where they lead",
     "reportingPeriod": "1 January to 7 November 2026",
-    "lastRecord": "30 November 2026",
+    "lastRecord": "1 December 2026",
     "footnote": "Illustrative prototype only. Funding amounts and relationships require final cleaning and validation."
   },
   "hero": {
@@ -20766,6 +20766,66 @@
       "origin": "Daily run",
       "sourceChecked": "Re-checked at source",
       "livePageEvidence": "\"إبرام اتفاقية تمويل بصيغة البيع لأجل بين الجمهورية اللبنانية والبنك الإسلامي للتنمية من أجل مشروع طريق تحويرة بقرقاشا -بشري\"",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Agriculture",
+      "ministryCode": "MoA",
+      "sector": "development",
+      "project": "Rehabilitation of the Agricultural Sector",
+      "status": "Announced",
+      "funders": [
+        "FAO"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [],
+      "region": "National",
+      "date": "2010-01-01",
+      "confidence": "Medium",
+      "sourceFeed": "Ministry of Agriculture",
+      "description": "The FAO has unanimously approved a Lebanese proposal for the rehabilitation of the agricultural sector affected by conflict, emphasizing the need for international support in various areas including direct assistance to farmers and sustainable water management.",
+      "sourceLink": "http://www.agriculture.gov.lb/Media/News/2026/«الفاو»-توافق-بالاجماع-على-مشروع-قرار-لبناني-لاعاد",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Unknown",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "«الفاو» توافق بالإجماع على مشروع قرار لبناني لإعادة تأهيل القطاع الزراعي المتضرّر من النزاع",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Agriculture",
+      "ministryCode": "MoA",
+      "sector": "development",
+      "project": "Humanitarian food assistance",
+      "status": "Ongoing",
+      "funders": [
+        "WFP"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [],
+      "region": "National",
+      "date": "2026-12-01",
+      "confidence": "High",
+      "sourceFeed": "ReliefWeb OCHA",
+      "description": "WFP is providing humanitarian food assistance through in-kind support and cash assistance to vulnerable populations in Lebanon, reaching approximately 1.1 million people since the escalation began.",
+      "sourceLink": "https://reliefweb.int/report/lebanon/lebanon-food-security-outlook-update-insecurity-and-weak-livelihood-recovery-sustain-crisis-ipc-phase-4-outcomes-november-2026-may-2027",
+      "note": "",
+      "fundingDate": "2026-09-30",
+      "dateBasis": "In-text: Disbursed",
+      "dateEvidence": "As of September 30, WFP had reached approximately 324,600 people with in-kind support and 768,000 people with cash assistance since the escalation began.",
+      "projectPeriod": "",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "WFP had reached approximately 324,600 people with in-kind support and 768,000 people with cash assistance since the escalation began.",
       "fundingType": "External donor"
     }
   ]
