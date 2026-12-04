@@ -3,7 +3,7 @@
     "title": "enmaeya Funding & Opportunities Dashboard",
     "subtitle": "Lebanon development projects, funding relationships, and where they lead",
     "reportingPeriod": "1 January to 7 November 2026",
-    "lastRecord": "2 December 2026",
+    "lastRecord": "3 December 2026",
     "footnote": "Illustrative prototype only. Funding amounts and relationships require final cleaning and validation."
   },
   "hero": {
@@ -20984,6 +20984,171 @@
       "origin": "Daily run",
       "sourceChecked": "Re-checked at source",
       "livePageEvidence": "funded by the European Union",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Education and Higher Education",
+      "ministryCode": "MoEHE",
+      "sector": "development",
+      "project": "National Youth Strategy 2026–2030",
+      "status": "Ongoing",
+      "funders": [
+        "UNICEF",
+        "UNFPA"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "Economic",
+        "Social and Environmental Council"
+      ],
+      "region": "National",
+      "date": "2026-12-03",
+      "confidence": "Medium",
+      "sourceFeed": "UNICEF Lebanon",
+      "description": "UNICEF and UNFPA are collaborating with the Ministry of Youth and Sports and the Economic, Social and Environmental Council to develop Lebanon's National Youth Strategy 2026–2030, focusing on youth engagement and policy development.",
+      "sourceLink": "https://www.unicef.org/lebanon/press-releases/advancing-lebanons-national-youth-strategy-20262030-ministry-youth-and-sports",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Unknown",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Energy and Water",
+      "ministryCode": "MoEW",
+      "sector": "development",
+      "project": "Enhancing Water Governance and Risk Preparedness in Lebanon",
+      "status": "Announced",
+      "funders": [
+        "Government of the Netherlands"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "UNICEF",
+        "Southern Lebanon Water Authority"
+      ],
+      "region": "South Lebanon",
+      "date": "2026-12-03",
+      "confidence": "High",
+      "sourceFeed": "Ministry of Energy and Water",
+      "description": "The Government of the Netherlands is funding a program aimed at enhancing water security and climate resilience in Lebanon, focusing on improving water resource monitoring and rehabilitating essential water and sanitation services for at least 100,000 people in conflict-affected areas of South Lebanon.",
+      "sourceLink": "https://www.energyandwater.gov.lb/ar/details/101242/%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A8%D9%8A%D9%86-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87-%D9%88%D9%87%D9%88%D9%84%D9%86%D8%AF%D8%A7-%D9%88%D8%A7%D9%84%D9%8A%D9%88%D9%86%D9%8A%D8%B3%D9%81-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A-%D9%88%D8%A7%D9%84%D9%82%D8%AF%D8%B1%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AA%D8%BA%D9%8A-%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE-%D9%88%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D8%B5%D8%AF%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%A7%D8%A6%D9%8A-%D9%8A%D8%AA%D8%B7%D9%84%D8%A8-%D8%AA%D8%AD%D9%88-%D9%84%D8%A7-%D9%86%D8%AD%D9%88-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A3%D9%83%D8%AB%D8%B1-%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A7-%D9%88%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Unknown",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"بتمويل من حكومة هولندا\"",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Energy and Water",
+      "ministryCode": "MoEW",
+      "sector": "development",
+      "project": "Strengthening Data-Driven Water Governance and Risk Preparedness in Lebanon",
+      "status": "Ongoing",
+      "funders": [
+        "Government of the Netherlands"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "UNICEF"
+      ],
+      "region": "South Lebanon",
+      "date": "2026-12-03",
+      "confidence": "High",
+      "sourceFeed": "UNICEF Lebanon",
+      "description": "The Government of the Netherlands is funding a programme to strengthen Lebanon's water security and climate resilience, focusing on improving water resources monitoring and restoring essential water services for at least 100,000 people in conflict-affected areas of South Lebanon.",
+      "sourceLink": "https://www.unicef.org/lebanon/press-releases/ministry-energy-and-water-netherlands-and-unicef-join-forces-strengthen-water",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"With funding from the Government of the Netherlands, the programme will strengthen Lebanon’s national water monitoring network...\"",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Public Health",
+      "ministryCode": "MoPH",
+      "sector": "health",
+      "project": "National Program for Combating Tuberculosis and AIDS",
+      "status": "Ongoing",
+      "funders": [
+        "World Health Organization",
+        "International Organization for Migration"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "International Organization for Migration",
+        "World Health Organization"
+      ],
+      "region": "National",
+      "date": "2026-12-01",
+      "confidence": "High",
+      "sourceFeed": "Ministry of Public Health",
+      "description": "The Ministry of Public Health is collaborating with the World Health Organization to secure medications for tuberculosis and AIDS, ensuring access to treatment and free testing for individuals with positive results in Lebanon.",
+      "sourceLink": "https://www.moph.gov.lb/ar/Media/view/88072/وزير-الصحة-في-اليوم-العالمي-للإيدز-الدواء-سيتأمن-للجميع-والفحوص-مجانية-لمن-تظهر-لديهم-نتائج-ايجابية",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "2025-01 -> 2026-09",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"أبرمت عقداً مع منظمة الصحة العالمية لشراء أدوية السل والإيدز بهدف تأمينها.\"",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Social Affairs",
+      "ministryCode": "MoSA",
+      "sector": "development",
+      "project": "Solidarity with Lebanon Initiative",
+      "status": "Planned",
+      "funders": [
+        "Polish donors"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "Friends of the Message Foundation"
+      ],
+      "region": "National",
+      "date": null,
+      "confidence": "Medium",
+      "sourceFeed": "Lebanese Presidency",
+      "description": "Polish donors plan to fund the Solidarity with Lebanon Initiative, which aims to provide support in nutrition, shelter, education, and healthcare for border villages in Lebanon.",
+      "sourceLink": "https://www.presidency.gov.lb/media/news/1795",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Unknown",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"المؤسسة تعتزم القيام بمبادرة التضامن مع لبنان التي تهدف إلى تقديم الدعم في مجالات التغذية والإيواء والتعليم والرعاية الصحية\"",
       "fundingType": "External donor"
     }
   ]
