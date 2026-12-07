@@ -21308,6 +21308,40 @@
       "sourceChecked": "Re-checked at source",
       "livePageEvidence": "افتُتح مركز بنين الطبي للرعاية الصحية الأولية في بلدة الشربين – الهرمل، بتاريخ 7 تشرين الثاني 2026",
       "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Agriculture",
+      "ministryCode": "MoA",
+      "sector": "economy",
+      "project": "Business Continuity Management Program",
+      "status": "Completed",
+      "funders": [
+        "German Federal Ministry for Economic Cooperation and Development"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "Chamber of Commerce",
+        "Industry and Agriculture of Zahle and Bekaa",
+        "GIZ"
+      ],
+      "region": "National",
+      "date": null,
+      "confidence": "High",
+      "sourceFeed": "Ministry of Agriculture",
+      "description": "The German Federal Ministry for Economic Cooperation and Development (BMZ) funded the Business Continuity Management Program, which supported 60 Lebanese agricultural and food institutions to enhance their readiness to face risks and continue production amid economic challenges.",
+      "sourceLink": "http://www.agriculture.gov.lb/Media/News/2026/برعاية-وزير-الزراعة،-اختتام-برنامج-لادارة-استمراري",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Unknown",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "",
+      "fundingType": "External donor"
     }
   ]
 }
