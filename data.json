@@ -3,7 +3,7 @@
     "title": "enmaeya Funding & Opportunities Dashboard",
     "subtitle": "Lebanon development projects, funding relationships, and where they lead",
     "reportingPeriod": "1 January to 7 November 2026",
-    "lastRecord": "3 December 2026",
+    "lastRecord": "8 December 2026",
     "footnote": "Illustrative prototype only. Funding amounts and relationships require final cleaning and validation."
   },
   "hero": {
@@ -21341,6 +21341,70 @@
       "origin": "Daily run",
       "sourceChecked": "Re-checked at source",
       "livePageEvidence": "",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Public Health",
+      "ministryCode": "MoPH",
+      "sector": "health",
+      "project": "Strengthening Primary Healthcare Services",
+      "status": "Signed",
+      "funders": [
+        "Government of Japan"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "UNICEF"
+      ],
+      "region": "National",
+      "date": "2026-12-08",
+      "confidence": "High",
+      "sourceFeed": "UNICEF Lebanon",
+      "description": "The Government of Japan, through JICA, signed an agreement with UNICEF and the Ministry of Public Health to strengthen Lebanon's primary healthcare system, focusing on equitable access to essential health services for vulnerable populations.",
+      "sourceLink": "https://www.unicef.org/lebanon/press-releases/japan-supports-unicef-and-ministry-public-health-strengthening-primary-healthcare",
+      "note": "",
+      "fundingDate": "2026-12-08",
+      "dateBasis": "In-text: Signed",
+      "dateEvidence": "\"the signing of a new agreement to strengthen Lebanon’s primary healthcare system\"",
+      "projectPeriod": "",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"the signing of a new agreement to strengthen Lebanon’s primary healthcare system\"",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Social Affairs",
+      "ministryCode": "MoSA",
+      "sector": "development",
+      "project": "Return due to Force Majeure (RFM) programme",
+      "status": "Completed",
+      "funders": [
+        "UNHCR"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "UNHCR"
+      ],
+      "region": "National",
+      "date": "2026-12-08",
+      "confidence": "High",
+      "sourceFeed": "ReliefWeb OCHA",
+      "description": "UNHCR assisted 17,292 Syrian refugees under the Return due to Force Majeure programme, providing humanitarian assistance for their return to Syria.",
+      "sourceLink": "https://reliefweb.int/report/lebanon/unhcr-facilitated-return-syrian-refugees-lebanon-30-november-2026",
+      "note": "",
+      "fundingDate": "2026-04-01",
+      "dateBasis": "In-text: Approved",
+      "dateEvidence": "\"The RFM programme was implemented between 1 April and 30 June 2026\"",
+      "projectPeriod": "2026-04 -> 2026-06",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"17,292 under the Return due to Force Majeure (RFM) programme\"",
       "fundingType": "External donor"
     }
   ]
