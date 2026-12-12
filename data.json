@@ -21696,6 +21696,38 @@
       "sourceChecked": "Fetch failed (scraped text only)",
       "livePageEvidence": "",
       "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Economy and Trade",
+      "ministryCode": "MoET",
+      "sector": "economy",
+      "project": "Economic recovery and rehabilitation of agro-food MSMEs in conflict-affected areas of Lebanon",
+      "status": "Announced",
+      "funders": [
+        "Malta"
+      ],
+      "amountRaw": "EUR 150,000",
+      "amountUSDm": 0.16,
+      "partners": [
+        "UNIDO"
+      ],
+      "region": "National",
+      "date": "2026-12-10",
+      "confidence": "High",
+      "sourceFeed": "UNIDO",
+      "description": "Malta will provide €150,000 to support the UNIDO project aimed at helping micro-, small and medium-sized enterprises in Lebanon restore and upgrade their productive capacity, with a focus on women-led enterprises.",
+      "sourceLink": "https://www.unido.org/news/malta-becomes-funding-partner-unido-its-first-contribution-technical-cooperation-project",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "2027 -> Unknown",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Fetch failed (scraped text only)",
+      "livePageEvidence": "",
+      "fundingType": "External donor"
     }
   ]
 }
