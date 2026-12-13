@@ -3,7 +3,7 @@
     "title": "enmaeya Funding & Opportunities Dashboard",
     "subtitle": "Lebanon development projects, funding relationships, and where they lead",
     "reportingPeriod": "1 January to 7 November 2026",
-    "lastRecord": "11 December 2026",
+    "lastRecord": "13 December 2026",
     "footnote": "Illustrative prototype only. Funding amounts and relationships require final cleaning and validation."
   },
   "hero": {
@@ -21727,6 +21727,36 @@
       "origin": "Daily run",
       "sourceChecked": "Fetch failed (scraped text only)",
       "livePageEvidence": "",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Interior and Municipalities",
+      "ministryCode": "MoIM",
+      "sector": "development",
+      "project": "EU mission to advise and train Lebanon’s security forces",
+      "status": "Planned",
+      "funders": [
+        "European Union"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [],
+      "region": "National",
+      "date": "2026-12-13",
+      "confidence": "Medium",
+      "sourceFeed": "EU Delegation Lebanon",
+      "description": "The EU is establishing a new mission to advise and train Lebanon’s security forces.",
+      "sourceLink": "https://www.eeas.europa.eu/eeas/opening-remarks-hrvp-kaja-kallas-30th-eu-gulf-cooperation-council-ministerial-meeting_en",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Unknown",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"The EU is establishing a new mission to advise and train Lebanon’s security forces.\"",
       "fundingType": "External donor"
     }
   ]
