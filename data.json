@@ -21758,6 +21758,36 @@
       "sourceChecked": "Re-checked at source",
       "livePageEvidence": "\"The EU is establishing a new mission to advise and train Lebanon’s security forces.\"",
       "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Agriculture",
+      "ministryCode": "MoA",
+      "sector": "development",
+      "project": "Support for Farmers and Rural Development",
+      "status": "Announced",
+      "funders": [],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "The LEE Experience"
+      ],
+      "region": "National",
+      "date": "2010-01-01",
+      "confidence": "Medium",
+      "sourceFeed": "Ministry of Agriculture",
+      "description": "The Ministry of Agriculture signed three memoranda of understanding to support farmers and enhance rural development through collaboration with local NGOs, focusing on economic initiatives and sustainable agricultural practices.",
+      "sourceLink": "http://www.agriculture.gov.lb/Media/News/2026/وزارة-الزراعة-توقع-ثلاث-مذكرات-تفاهم-لدعم-المزارعي",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Unknown",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "",
+      "fundingType": "Unknown"
     }
   ]
 }
