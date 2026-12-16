@@ -3,7 +3,7 @@
     "title": "enmaeya Funding & Opportunities Dashboard",
     "subtitle": "Lebanon development projects, funding relationships, and where they lead",
     "reportingPeriod": "1 January to 7 November 2026",
-    "lastRecord": "13 December 2026",
+    "lastRecord": "16 December 2026",
     "footnote": "Illustrative prototype only. Funding amounts and relationships require final cleaning and validation."
   },
   "hero": {
@@ -21760,34 +21760,70 @@
       "fundingType": "External donor"
     },
     {
-      "ministry": "Ministry of Agriculture",
-      "ministryCode": "MoA",
+      "ministry": "Ministry of Energy and Water",
+      "ministryCode": "MoEW",
       "sector": "development",
-      "project": "Support for Farmers and Rural Development",
-      "status": "Announced",
-      "funders": [],
+      "project": "Omani Fuel Donation",
+      "status": "Signed",
+      "funders": [
+        "Government of Oman"
+      ],
       "amountRaw": "Not specified",
       "amountUSDm": null,
       "partners": [
-        "The LEE Experience"
+        "Uniterminal"
       ],
       "region": "National",
-      "date": "2010-01-01",
-      "confidence": "Medium",
-      "sourceFeed": "Ministry of Agriculture",
-      "description": "The Ministry of Agriculture signed three memoranda of understanding to support farmers and enhance rural development through collaboration with local NGOs, focusing on economic initiatives and sustainable agricultural practices.",
-      "sourceLink": "http://www.agriculture.gov.lb/Media/News/2026/وزارة-الزراعة-توقع-ثلاث-مذكرات-تفاهم-لدعم-المزارعي",
+      "date": "2026-12-16",
+      "confidence": "High",
+      "sourceFeed": "Ministry of Energy and Water",
+      "description": "The Government of Oman signed a contract to provide diesel and gasoline to the Lebanese government, with Uniterminal responsible for distribution to public hospitals and other official institutions.",
+      "sourceLink": "https://www.energyandwater.gov.lb/ar/details/101247/%D8%A7%D9%84%D8%B5%D8%AF%D9%8A-%D9%8A%D9%88%D9%82%D8%B9-%D8%B9%D9%84%D9%89-%D9%87%D8%A8%D8%A9-%D9%85%D8%AD%D8%B1%D9%88%D9%82%D8%A7%D8%AA-%D8%B9%D9%85%D8%A7%D9%86%D9%8A%D8%A9",
+      "note": "",
+      "fundingDate": "2026-12-01",
+      "dateBasis": "In-text: Signed",
+      "dateEvidence": "\"توقيع عقد تسليم هبة من وقود الديزل (المازوت) والبنزين المقدمة من حكومة سلطنة عُمان\"",
+      "projectPeriod": "",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"توقيع عقد تسليم هبة من وقود الديزل (المازوت) والبنزين المقدمة من حكومة سلطنة عُمان\"",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Public Health",
+      "ministryCode": "MoPH",
+      "sector": "health",
+      "project": "Awareness Campaign on Mental Health for Men",
+      "status": "Ongoing",
+      "funders": [
+        "European Union",
+        "International Organization for Migration"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "Embrace",
+        "IOM"
+      ],
+      "region": "National",
+      "date": "2026-11-17",
+      "confidence": "High",
+      "sourceFeed": "Ministry of Public Health",
+      "description": "The European Union is funding a national awareness campaign on mental health for men, implemented by the Ministry of Public Health and Embrace, to promote the national hotline 1564 for psychological support.",
+      "sourceLink": "https://www.moph.gov.lb/وزارتا-الصحة-والأشغال-تطلقان-حملة-للتوعية-على-الصحة-النفسية-للرجال-وتعززان-التعريف-بخط-الحياة-1564-ناصر-الدين-الصحة-النفسية-أساسية-وضمان-الوصول-إلى-الدعم-مسؤولية-وطنية-مشتركة",
       "note": "",
       "fundingDate": null,
       "dateBasis": "Not stated in article",
       "dateEvidence": "",
       "projectPeriod": "",
-      "in2025_26": "Unknown",
+      "in2025_26": "Yes",
       "enmaeyaLink": "",
       "origin": "Daily run",
-      "sourceChecked": "Re-checked at source",
+      "sourceChecked": "Fetch failed (scraped text only)",
       "livePageEvidence": "",
-      "fundingType": "Unknown"
+      "fundingType": "External donor"
     }
   ]
 }
