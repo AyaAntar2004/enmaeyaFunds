@@ -21824,6 +21824,39 @@
       "sourceChecked": "Fetch failed (scraped text only)",
       "livePageEvidence": "",
       "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Agriculture",
+      "ministryCode": "MoA",
+      "sector": "development",
+      "project": "National Drought Plan",
+      "status": "Ongoing",
+      "funders": [
+        "FAO",
+        "Global Environment Facility"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "Issam Fares Institute for Public Policy and International Affairs"
+      ],
+      "region": "National",
+      "date": "2025-02-21",
+      "confidence": "Medium",
+      "sourceFeed": "FAO Lebanon",
+      "description": "FAO is supporting the development of Lebanon's National Drought Plan under the GEF-funded project aimed at implementing UNCCD COP Drought Decisions, focusing on enhancing the country's preparedness for drought.",
+      "sourceLink": "https://www.fao.org/lebanon/news/detail/ifi--fao-and-the-ministry-of-agriculture-advance-the-development-of-lebanon-s-national-drought-plan/en",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Unknown",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "The development of Lebanon’s National Drought Plan is supported by FAO under the Global Environment Facility (GEF)-funded project 'Enabling Activities for Implementing UNCCD COP Drought Decisions.'",
+      "fundingType": "External donor"
     }
   ]
 }
