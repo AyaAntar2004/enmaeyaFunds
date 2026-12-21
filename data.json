@@ -3,7 +3,7 @@
     "title": "enmaeya Funding & Opportunities Dashboard",
     "subtitle": "Lebanon development projects, funding relationships, and where they lead",
     "reportingPeriod": "1 January to 7 November 2026",
-    "lastRecord": "18 December 2026",
+    "lastRecord": "21 December 2026",
     "footnote": "Illustrative prototype only. Funding amounts and relationships require final cleaning and validation."
   },
   "hero": {
@@ -22037,6 +22037,100 @@
       "origin": "Daily run",
       "sourceChecked": "Re-checked at source",
       "livePageEvidence": "we aim for the Council decision to launch in Octob",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Social Affairs",
+      "ministryCode": "MoSA",
+      "sector": "development",
+      "project": "WFP Assistance to Vulnerable Populations",
+      "status": "Ongoing",
+      "funders": [
+        "WFP"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "Government of Lebanon"
+      ],
+      "region": "National",
+      "date": "2026-12-21",
+      "confidence": "High",
+      "sourceFeed": "ReliefWeb OCHA",
+      "description": "WFP's partnership with the Government of Lebanon enabled assistance to an additional 1.2 million conflict-affected people since March 2026, bringing its cumulative reach to 2 million.",
+      "sourceLink": "https://reliefweb.int/report/lebanon/wfp-lebanon-country-brief-december-2026",
+      "note": "",
+      "fundingDate": "2026-03-01",
+      "dateBasis": "In-text: Approved",
+      "dateEvidence": "enabled assistance to an additional 1.2 million conflict-affected people since March 2026",
+      "projectPeriod": "2026-03 -> Unknown",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "WFP’s partnership with the Government of Lebanon enabled assistance to an additional 1.2 million conflict-affected people since March 2026.",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Social Affairs",
+      "ministryCode": "MoSA",
+      "sector": "development",
+      "project": "Response to Evacuated Families in Tripoli",
+      "status": "Ongoing",
+      "funders": [
+        "IFRC"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "Lebanese Red Cross"
+      ],
+      "region": "North Lebanon",
+      "date": "2026-12-18",
+      "confidence": "High",
+      "sourceFeed": "ReliefWeb OCHA",
+      "description": "The IFRC announced ongoing support for families evacuated from unsafe buildings in Tripoli, with the Lebanese Red Cross providing immediate assistance and relief items.",
+      "sourceLink": "https://reliefweb.int/report/lebanon/response-evacuated-families-tripoli-lebanon-dref-final-report-mdrlb020",
+      "note": "",
+      "fundingDate": "2026-12-18",
+      "dateBasis": "In-text: Announced",
+      "dateEvidence": "\"Following the February incidents, the Government of Lebanon ordered the evacuation of at least 114 buildings identified as at immediate risk of collapse, with affected families eligible for temporary housing support.\"",
+      "projectPeriod": "",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"Response To Evacuated Families in Tripoli, Lebanon - DREF Final Report (MDRLB020)\"",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Social Affairs",
+      "ministryCode": "MoSA",
+      "sector": "development",
+      "project": "Lebanon Humanitarian Fund (LHF) 2026 Fourth Reserve Allocation",
+      "status": "Announced",
+      "funders": [
+        "United States"
+      ],
+      "amountRaw": "USD 91 million",
+      "amountUSDm": 91,
+      "partners": [],
+      "region": "National",
+      "date": "2026-12-18",
+      "confidence": "High",
+      "sourceFeed": "ReliefWeb OCHA",
+      "description": "The Lebanon Humanitarian Fund allocated USD 91 million to support 15 projects addressing severe humanitarian needs across six priority districts and beyond, focusing on multipurpose cash assistance, food security, WASH, health, nutrition, shelter, protection, and mine action.",
+      "sourceLink": "https://reliefweb.int/report/lebanon/lebanon-humanitarian-fund-lhf-2026-fourth-reserve-allocation-us-award-tranche-ii",
+      "note": "",
+      "fundingDate": "2026-12-18",
+      "dateBasis": "In-text: Allocated",
+      "dateEvidence": "the Lebanon Humanitarian Fund (LHF) has allocated US$91 million",
+      "projectPeriod": "",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "the Lebanon Humanitarian Fund (LHF) has allocated US$91 million through its 2026 Fourth Reserve Allocation",
       "fundingType": "External donor"
     }
   ]
