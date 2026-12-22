@@ -3,7 +3,7 @@
     "title": "enmaeya Funding & Opportunities Dashboard",
     "subtitle": "Lebanon development projects, funding relationships, and where they lead",
     "reportingPeriod": "1 January to 7 November 2026",
-    "lastRecord": "21 December 2026",
+    "lastRecord": "22 December 2026",
     "footnote": "Illustrative prototype only. Funding amounts and relationships require final cleaning and validation."
   },
   "hero": {
@@ -22131,6 +22131,99 @@
       "origin": "Daily run",
       "sourceChecked": "Re-checked at source",
       "livePageEvidence": "the Lebanon Humanitarian Fund (LHF) has allocated US$91 million through its 2026 Fourth Reserve Allocation",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Agriculture",
+      "ministryCode": "MoA",
+      "sector": "economy",
+      "project": "Support for Agricultural Exports",
+      "status": "Ongoing",
+      "funders": [],
+      "amountRaw": "185 billion Lebanese Lira",
+      "amountUSDm": null,
+      "partners": [
+        "Ministry of Agriculture",
+        "Agricultural Research Institute"
+      ],
+      "region": "National",
+      "date": "2026-12-22",
+      "confidence": "High",
+      "sourceFeed": "Lebanese Presidency",
+      "description": "The Agricultural Research Institute reported that it generated 185 billion Lebanese Lira for the Ministry of Agriculture over 11 months, supporting agricultural exports, particularly apples.",
+      "sourceLink": "https://www.presidency.gov.lb/media/news/1883",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"استطاعت، من خلال عملها، ادخال مبلغ 185 مليار ليرة لبنانية الى الوزارة خلال 11 شهراً\"",
+      "fundingType": "Ministry budget"
+    },
+    {
+      "ministry": "Ministry of Public Health",
+      "ministryCode": "MoPH",
+      "sector": "health",
+      "project": "UNFPA Humanitarian Response",
+      "status": "Ongoing",
+      "funders": [
+        "UNFPA"
+      ],
+      "amountRaw": "USD 25 million",
+      "amountUSDm": 25,
+      "partners": [],
+      "region": "National",
+      "date": "2026-12-21",
+      "confidence": "High",
+      "sourceFeed": "ReliefWeb OCHA",
+      "description": "UNFPA requires USD 25 million for its humanitarian response in Lebanon, of which only 28% has been received, indicating a critical funding gap of USD 18.1 million.",
+      "sourceLink": "https://reliefweb.int/report/lebanon/unfpa-situation-report-lebanon-crisis-9-november-11-december-2026",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"only 28 per cent of the US$25 million UNFPA required for humanitarian response in Lebanon has been received\"",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Social Affairs",
+      "ministryCode": "MoSA",
+      "sector": "development",
+      "project": "Lebanon Civil Unrest 2026 - DREF Operation",
+      "status": "Ongoing",
+      "funders": [
+        "IFRC"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "Lebanese Red Cross"
+      ],
+      "region": "National",
+      "date": "2026-12-21",
+      "confidence": "High",
+      "sourceFeed": "ReliefWeb OCHA",
+      "description": "The IFRC announced funding for the Lebanon Civil Unrest 2026 DREF Operation to support the Lebanese Red Cross in responding to the urgent humanitarian needs arising from the civil unrest, affecting approximately 100,000 people.",
+      "sourceLink": "https://reliefweb.int/report/lebanon/lebanon-civil-unrest-2026-dref-operation-mdrlb021",
+      "note": "",
+      "fundingDate": "2026-12-08",
+      "dateBasis": "In-text: Announced",
+      "dateEvidence": "an estimated 100,000 people are directly affected and 25,000 people are in need of urgent humanitarian and emergency medical support",
+      "projectPeriod": "",
+      "in2025_26": "NO - 2026",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "Lebanon Civil Unrest 2026 - DREF Operation (MDRLB021) - Lebanon | ReliefWeb",
       "fundingType": "External donor"
     }
   ]
