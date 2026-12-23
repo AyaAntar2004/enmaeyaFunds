@@ -22225,6 +22225,36 @@
       "sourceChecked": "Re-checked at source",
       "livePageEvidence": "Lebanon Civil Unrest 2026 - DREF Operation (MDRLB021) - Lebanon | ReliefWeb",
       "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Social Affairs",
+      "ministryCode": "MoSA",
+      "sector": "development",
+      "project": "UNRWA Syria, Lebanon and Jordan Humanitarian Appeal 2027",
+      "status": "Announced",
+      "funders": [
+        "UNRWA"
+      ],
+      "amountRaw": "USD 163.7 million",
+      "amountUSDm": 163.7,
+      "partners": [],
+      "region": "National",
+      "date": "2026-12-22",
+      "confidence": "High",
+      "sourceFeed": "UNRWA",
+      "description": "UNRWA is seeking USD 163.7 million to address urgent humanitarian and protection needs for Palestine Refugees in Lebanon, including cash assistance, health consultations, education support, and shelter assistance.",
+      "sourceLink": "https://reliefweb.int/report/syrian-arab-republic/unrwa-syria-lebanon-and-jordan-humanitarian-appeal-2027",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Unknown",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "UNRWA is seeking US$ 163.7 million to address urgent humanitarian and protection needs across the three fields.",
+      "fundingType": "External donor"
     }
   ]
 }
