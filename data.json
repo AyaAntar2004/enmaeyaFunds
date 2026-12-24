@@ -3,7 +3,7 @@
     "title": "enmaeya Funding & Opportunities Dashboard",
     "subtitle": "Lebanon development projects, funding relationships, and where they lead",
     "reportingPeriod": "1 January to 7 November 2026",
-    "lastRecord": "22 December 2026",
+    "lastRecord": "23 December 2026",
     "footnote": "Illustrative prototype only. Funding amounts and relationships require final cleaning and validation."
   },
   "hero": {
@@ -22255,6 +22255,67 @@
       "sourceChecked": "Re-checked at source",
       "livePageEvidence": "UNRWA is seeking US$ 163.7 million to address urgent humanitarian and protection needs across the three fields.",
       "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Energy and Water",
+      "ministryCode": "MoEW",
+      "sector": "development",
+      "project": "World Bank Loan for Energy Sector",
+      "status": "Ongoing",
+      "funders": [
+        "World Bank"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "Electricity of Lebanon",
+        "Electricity Regulatory Authority"
+      ],
+      "region": "National",
+      "date": "2026-12-23",
+      "confidence": "Medium",
+      "sourceFeed": "Ministry of Energy and Water",
+      "description": "The World Bank is providing a loan for the energy sector in Lebanon, with ongoing discussions between the Minister of Energy and Water and the World Bank.",
+      "sourceLink": "https://www.energyandwater.gov.lb/ar/details/101250/%D8%A5%D8%AC%D8%AA%D9%85%D8%A7%D8%B9-%D8%B9%D9%85%D9%84-%D9%84%D9%84%D8%B5%D8%AF%D9%8A-%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D9%84%D9%82%D8%B1%D8%B6-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Unknown",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"قرض البنك الدولي المخصص لقطاع الطاقة\"",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of National Defense",
+      "ministryCode": "MoND",
+      "sector": "development",
+      "project": "Financial grant for military and security forces",
+      "status": "Signed",
+      "funders": [],
+      "amountRaw": "25 million LBP",
+      "amountUSDm": null,
+      "partners": [],
+      "region": "National",
+      "date": "2026-01-01",
+      "confidence": "High",
+      "sourceFeed": "Lebanese Presidency",
+      "description": "President Aoun signed a decree to allocate 25 million LBP from the budget reserve to cover individual financial grants for military and security personnel in recognition of their sacrifices during difficult circumstances.",
+      "sourceLink": "https://www.presidency.gov.lb/media/news/1890",
+      "note": "",
+      "fundingDate": "2026-12-23",
+      "dateBasis": "In-text: Signed",
+      "dateEvidence": "المرسوم الرقم 4589 تاريخ 23 كانون الأول 2026",
+      "projectPeriod": "",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "قدرها 25 مليون ليرة",
+      "fundingType": "Ministry budget"
     }
   ]
 }
