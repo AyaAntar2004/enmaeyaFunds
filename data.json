@@ -22316,6 +22316,39 @@
       "sourceChecked": "Re-checked at source",
       "livePageEvidence": "قدرها 25 مليون ليرة",
       "fundingType": "Ministry budget"
+    },
+    {
+      "ministry": "Ministry of Social Affairs",
+      "ministryCode": "MoSA",
+      "sector": "development",
+      "project": "Support for Displaced Families",
+      "status": "Signed",
+      "funders": [
+        "Qatar Charity",
+        "Première Urgence Internationale"
+      ],
+      "amountRaw": "USD 205,000",
+      "amountUSDm": 0.2,
+      "partners": [
+        "Première Urgence Internationale"
+      ],
+      "region": "National",
+      "date": "2026-12-06",
+      "confidence": "High",
+      "sourceFeed": "ReliefWeb OCHA",
+      "description": "Qatar Charity and Première Urgence Internationale signed a US$205,000 agreement to provide emergency cash assistance to 160 displaced households in Lebanon and rehabilitate eight sites, including public facilities and a primary healthcare center.",
+      "sourceLink": "https://reliefweb.int/report/lebanon/sidelines-doha-forum-2026-qatar-charity-pui-sign-us205000-agreement-support-displaced-families-lebanon-enar",
+      "note": "",
+      "fundingDate": "2026-12-06",
+      "dateBasis": "In-text: Signed",
+      "dateEvidence": "\"Qatar Charity (QC) and Première Urgence Internationale (PUI) signed a US$205,000 agreement\"",
+      "projectPeriod": "",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "\"Qatar Charity (QC) and Première Urgence Internationale (PUI) signed a US$205,000 agreement\"",
+      "fundingType": "External donor"
     }
   ]
 }
