@@ -3,7 +3,7 @@
     "title": "enmaeya Funding & Opportunities Dashboard",
     "subtitle": "Lebanon development projects, funding relationships, and where they lead",
     "reportingPeriod": "1 January to 7 November 2026",
-    "lastRecord": "23 December 2026",
+    "lastRecord": "28 December 2026",
     "footnote": "Illustrative prototype only. Funding amounts and relationships require final cleaning and validation."
   },
   "hero": {
@@ -22348,6 +22348,40 @@
       "origin": "Daily run",
       "sourceChecked": "Re-checked at source",
       "livePageEvidence": "\"Qatar Charity (QC) and Première Urgence Internationale (PUI) signed a US$205,000 agreement\"",
+      "fundingType": "External donor"
+    },
+    {
+      "ministry": "Ministry of Education and Higher Education",
+      "ministryCode": "MoEHE",
+      "sector": "education",
+      "project": "Digital Arabic Content Award 2025–2026",
+      "status": "Announced",
+      "funders": [
+        "ESCWA",
+        "World Summit Awards"
+      ],
+      "amountRaw": "Not specified",
+      "amountUSDm": null,
+      "partners": [
+        "Ata3allam",
+        "Raise-Lab"
+      ],
+      "region": "National",
+      "date": "2026-12-28",
+      "confidence": "Medium",
+      "sourceFeed": "ESCWA",
+      "description": "ESCWA announced the winners of the Digital Arabic Content Award 2025–2026, which includes two projects from Lebanon: Ata3allam, an interactive application for teaching children Arabic, and Raise-Lab, a platform for child development assessment tools. The funding details are not specified.",
+      "sourceLink": "https://www.unescwa.org/news/escwa-announces-12-winning-projects-digital-arabic-content-award-2025%E2%80%932026",
+      "note": "",
+      "fundingDate": null,
+      "dateBasis": "Not stated in article",
+      "dateEvidence": "",
+      "projectPeriod": "",
+      "in2025_26": "Yes",
+      "enmaeyaLink": "",
+      "origin": "Daily run",
+      "sourceChecked": "Re-checked at source",
+      "livePageEvidence": "ESCWA announces 12 winning projects of the Digital Arabic Content Award 2025–2026",
       "fundingType": "External donor"
     }
   ]
